@@ -1,0 +1,85 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &9044016467424709353
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 9044016467424709359}
+  - component: {fileID: 9044016467424709352}
+  m_Layer: 0
+  m_Name: GameManager
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &9044016467424709359
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 9044016467424709353}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 4.7, y: 0.6640425, z: -0.00000011920929}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &9044016467424709352
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 9044016467424709353}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 495bb9114f3199649a5e4bd431106877, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  GameScene: 1
+  ShipController: {fileID: 7158681120894574010, guid: 0833304ef552a394ea7bff3a10d91d23,
+    type: 3}
+  Effects:
+  - {fileID: 3659241857372091785, guid: 1826abdd76fae5d46817f679cfdc57ba, type: 3}
+  - {fileID: 4578759010702977042, guid: ffb828592e2ead341870db393018dd19, type: 3}
+  - {fileID: 2836555443029771348, guid: fa5e9ec43ae685b419b7888c5319be17, type: 3}
+  - {fileID: 3593282078340902234, guid: 2638585ab7a28e14f992f05694e2e409, type: 3}
+  - {fileID: 4407740399746065556, guid: 00fe9e48a4a909e4abdaedbdb6f5be0a, type: 3}
+  skinShip:
+  - {fileID: 120016, guid: 2788c8b9c6a436b4c9aea7bda1571225, type: 3}
+  - {fileID: 120016, guid: 1483dbf7f27412b4897916f4460ce279, type: 3}
+  - {fileID: 165380, guid: 191c09bfa0c7c2043a8932360bd0b4a4, type: 3}
+  - {fileID: 165380, guid: 8052ad95449f5d84fbf9a5650bf2499d, type: 3}
+  - {fileID: 113338, guid: 00060e3288f3568498e6d978cc30f4a1, type: 3}
+  - {fileID: 113338, guid: 6c53e8cf8b1f15e4a8d6401f8ebaafaa, type: 3}
+  skinCapitan:
+  - {fileID: 4303861518610017317, guid: e8ba0a4662ec2774188330dd55b3a716, type: 3}
+  - {fileID: 8462786070520990216, guid: 8baf359052d2ea64a9fc049f3f0ff4ad, type: 3}
+  - {fileID: 4503394457879736480, guid: eb17a3e79ad58404a9e09f303e2028fa, type: 3}
+  - {fileID: 7578546207030204031, guid: 6f1768e6b07bc8744bb4d40e48f7f40c, type: 3}
+  - {fileID: 6299230350738961087, guid: c05d2b2eeee2b084ab22dacc915fdeeb, type: 3}
+  - {fileID: 1841825897115286010, guid: 9c6c1f4cc52cea5468db3e4bbf70f3c3, type: 3}
+  - {fileID: 4805272712162242339, guid: 7f8b8359c323ce94e834190cfd8f82c1, type: 3}
+  - {fileID: 1053548516505103388, guid: 8cb5baf60b07a3d42beee94913c3b0f1, type: 3}
+  - {fileID: 1305322308149140163, guid: af23541362837834eafd9615159764db, type: 3}
+  - {fileID: 3939127894654697935, guid: 969a6671ed812ef41a33e0cd1db5541a, type: 3}
+  - {fileID: 1451995636772060312, guid: 82ec04fb5a55cd94eab0c5a1c849a77a, type: 3}
+  SkillPanel: {fileID: 7859074936123296650, guid: aa8cd5f32abce5f48af4e03512bf957c,
+    type: 3}
+  Character: {fileID: 0}
+  dangeonZone: {fileID: 3825891076252867938, guid: 741f2bfc3624fa24697ed8ba4b588330,
+    type: 3}
+  startRadial: 90
+  minRadial: 40
+  speedZone: 0.8
+  zoneRadial: 0
+  numerPlayers: 0
+  numerKills: 0
+  allPlayers: []
